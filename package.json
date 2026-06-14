@@ -1,0 +1,20 @@
+{
+  "name": "everyone-loves-always-cast",
+  "noita.workshop.id": "3744599542",
+  "description": "All wands have an Always Cast :)",
+  "author": "necauqua",
+  "version": "0.1.0",
+  "private": true,
+  "noita.name": "Everyone Loves Always Cast",
+  "noita.compat": 12,
+  "noita.workshop.name": "Everyone Loves Always Cast",
+  "noita.workshop.description": "All wands have an Always Cast :)",
+  "scripts": {
+    "start": "nts run",
+    "build": "nts build"
+  },
+  "dependencies": {
+    "@noita-ts/base": "latest",
+    "@noita-ts/nxml": "latest"
+  }
+}
